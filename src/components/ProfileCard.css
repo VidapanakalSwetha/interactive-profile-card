@@ -1,0 +1,54 @@
+.profile-card {
+  width: 260px;
+  padding: 22px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+.profile-card h2 {
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+.profile-card h4 {
+  color: #6c757d;
+  margin-bottom: 12px;
+}
+
+.profile-card p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.profile-card button {
+  padding: 10px 22px;
+  border-radius: 25px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+.profile-card button {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.profile-card button:hover {
+  transform: scale(1.05);
+}
+
+
+.profile-card button:active {
+  background-color: #dc3545;
+}
